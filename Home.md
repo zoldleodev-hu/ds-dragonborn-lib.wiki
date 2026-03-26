@@ -1,7 +1,7 @@
 # Creating a custom species with Dragonborn Lib
 In this guide, we'll go over how to create a custom species for DragonSurvival using Dragonborn Lib. We'll skip anything that is the same as creating one normally, assuming you already know the basics.
 ## Creating the model
-1. Dragonborn lib currently supports 2 different attachment points on the player, these being "Head", and "Body". Simply create the bones for these and put anything you want attached to the player under them!![](<img width="111" height="72" alt="kép" src="https://github.com/user-attachments/assets/5bca1629-b397-4908-94a5-e00f43af644b" />)
+1. Dragonborn lib currently supports 2 different attachment points on the player, these being "Head", and "Body". Simply create the bones for these and put anything you want attached to the player under them!
 2. You'll have to make 3 different models; one for players with slim skin (Alex), one for players with wide skin (Steve), and one that'll get rendered on the players. This is required for, for example the placeable dragon soul. The file names should be: `<name>_slim.geo.json`, `<name>_wide.geo.json` and `<name>_extras.geo.json`. Replace `<name>` with whatever you want to use to reference the models later on. Make sure that the slim and wide models include a player model, while the third one does not!
 3. The skin textures will be 512x512 pixels, and the player's skin is rendered at the bottom left corner with the size of 64x64. Make sure you leave space for it!
 ## Creating the body
